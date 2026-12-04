@@ -1,7 +1,8 @@
 # One Line Only: The Late-for-Work Excuse Contest
 
-Entry for the make.fun late-for-work excuse bounty. The program writes
-one line, 120 characters or fewer, to `/output/entry.txt`.
+Entry for the make.fun late-for-work excuse bounty. The program
+writes one line, no longer than 120 characters, to
+`/output/entry.txt`.
 
 It takes no input and needs no network access.
 
